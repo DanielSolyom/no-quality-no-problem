@@ -1,4 +1,10 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.0.18
+Date: 2026-12-02
+  Changes:
+    - Compatibility release for Factorio 2.1.26 (experimental).
+    - Validated against an unmodified game with and without Space Age, including enemy, asteroid, acid and player gameplay regressions.
+---------------------------------------------------------------------------------------------------
 Version: 1.0.17
 Date: 2026-11-23
   Changes:
