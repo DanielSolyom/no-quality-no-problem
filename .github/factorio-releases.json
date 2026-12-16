@@ -86,6 +86,16 @@
       "source_commit": "cd2a2a41a5c61b511a1617b18124f1d6ec2152ea",
       "source_fingerprint": "40714d032cb3007357e0397491b9f89cf6ac548a17fb1c43fbfe407355148799",
       "status": "passed"
+    },
+    "2.1.28": {
+      "mod_version": "1.0.20",
+      "release_date": "2026-12-16",
+      "release_ref": "v1.0.20",
+      "release_status": "pending",
+      "run_url": "https://github.com/DanielSolyom/no-quality-no-problem/actions/runs/49795857487",
+      "source_commit": "1de10adfb36441d37ccbfadf799a2287ba51e911",
+      "source_fingerprint": "40714d032cb3007357e0397491b9f89cf6ac548a17fb1c43fbfe407355148799",
+      "status": "passed"
     }
   },
   "main_release": {
